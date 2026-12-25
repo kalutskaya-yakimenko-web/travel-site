@@ -1,0 +1,5 @@
+.banner__title {
+  margin: 0;
+  font-size: clamp(24px, 2.7vw, 40px);
+  line-height: 1.3;
+}
