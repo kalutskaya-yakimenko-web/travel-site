@@ -1,0 +1,13 @@
+.banner__image {
+  width: 28vw;
+  max-width: 400px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+@media (max-width: 768px) {
+  .banner__image {
+    width: 100%;
+  }
+}
