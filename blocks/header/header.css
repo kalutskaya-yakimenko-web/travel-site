@@ -4,7 +4,7 @@
   align-items: center;
   flex-wrap: wrap;
   gap: 16px;
-  padding: 50px 23px 50px 68px;
+  padding: 50px 78px;
 }
 
 @media (max-width: 768px) {
