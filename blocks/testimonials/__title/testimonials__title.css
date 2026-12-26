@@ -1,0 +1,12 @@
+.testimonials__title {
+  max-width: 500px;
+  margin: 0 0 120px;
+  font-size: clamp(24px, 2.8vw, 40px);
+  line-height: 1.2;
+}
+
+@media (max-width: 768px) {
+  .testimonials__title {
+    margin-bottom: 48px;
+  }
+}
