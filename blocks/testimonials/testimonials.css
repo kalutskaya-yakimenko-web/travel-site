@@ -1,0 +1,15 @@
+.testimonials {
+  padding: 160px 78px 144px;
+}
+
+@media (max-width: 1024px) {
+  .testimonials {
+    padding: 80px 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .testimonials {
+    padding: 48px 20px;
+  }
+}
